@@ -7,9 +7,13 @@
 <title>회원 가입 확인</title>
 </head>
 <body>
-	<h2>회원 가입 정보</h2>
-	<hr>
+
+
 	<%
+	
+	request.setCharacterEncoding("UTF-8");   // 한글 깨짐 방지
+	
+	
 	String id = request.getParameter("memberid");
 	String pw = request.getParameter("memberpw");
 	String name = request.getParameter("membername");
@@ -26,7 +30,7 @@
 	String intro = request.getParameter("introduce");
 	%>
 	
-	<h2>회원 가입 정보</h2>
+<h2>회원 가입 정보</h2>
 	<hr>
 	<ul>
 		<li>아이디 : <%=id %> </li>
